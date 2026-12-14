@@ -1,0 +1,647 @@
+<rules xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:style id="1">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="50" w:afterLines="50" w:after="50" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="0"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:kern w:val="44"/>
+      <w:sz w:val="32"/>
+      <w:szCs w:val="32"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="2">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="50" w:afterLines="50" w:after="50" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="1"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="30"/>
+      <w:szCs w:val="30"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="3">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="156" w:afterLines="50" w:after="156" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="2"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="28"/>
+      <w:szCs w:val="28"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="4">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="156" w:afterLines="50" w:after="156" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="3"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="5">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="156" w:afterLines="50" w:after="156" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="4"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="6">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="156" w:afterLines="50" w:after="156" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="5"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="7">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="50" w:afterLines="50" w:after="50" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="6"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="8">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="50" w:afterLines="50" w:after="50" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="7"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="9">
+    <w:pPr>
+      <w:keepNext/>
+      <w:keepLines/>
+      <w:spacing w:beforeLines="50" w:before="50" w:afterLines="50" w:after="50" w:line="240" w:lineRule="auto"/>
+      <w:outlineLvl w:val="8"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="宋体"/>
+      <w:b/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="10">
+    <w:pPr>
+      <w:spacing w:beforeLines="30" w:before="93" w:afterLines="30" w:after="93" w:line="360" w:lineRule="auto"/>
+      <w:ind w:firstLineChars="200" w:firstLine="480"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体"/>
+      <w:bCs/>
+      <w:sz w:val="24"/>
+      <w:szCs w:val="36"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="11">
+    <w:pPr>
+      <w:jc w:val="center"/>
+      <w:ind w:left="420" w:hanging="420"/>
+      <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cstheme="majorBidi"/>
+      <w:szCs w:val="20"/>
+      <w:sz w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="12">
+    <w:pPr>
+      <w:jc w:val="center"/>
+      <w:spacing w:beforeLines="30" w:before="93" w:afterLines="30" w:after="93" w:line="360" w:lineRule="auto"/>
+      <w:ind w:left="420" w:hanging="420"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cstheme="majorBidi"/>
+      <w:szCs w:val="20"/>
+      <w:sz w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="13">
+    <w:pPr>
+      <w:jc w:val="center"/>
+      <w:textAlignment w:val="center"/>
+      <w:spacing w:beforeLines="30" w:before="93" w:afterLines="30" w:after="93" w:line="360" w:lineRule="auto"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="Times New Roman" w:hint="eastAsia"/>
+      <w:szCs w:val="24"/>
+      <w:sz w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="14">
+    <w:pPr>
+      <w:spacing w:beforeLines="30" w:before="93" w:afterLines="30" w:after="93" w:line="240" w:lineRule="auto"/>
+      <w:jc w:val="left"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="Calibri" w:cs="Times New Roman"/>
+      <w:szCs w:val="21"/>
+      <w:sz w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="15">
+    <w:pPr>
+      <w:widowControl w:val="0"/>
+      <w:jc w:val="both"/>
+      <w:spacing w:beforeLines="30" w:before="93" w:afterLines="30" w:after="93" w:line="360" w:lineRule="auto"/>
+      <w:ind w:firstLine="480"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:cs="Times New Roman" w:hint="eastAsia"/>
+      <w:szCs w:val="24"/>
+      <w:sz w:val="24"/>
+    </w:rPr>
+  </w:style>
+  <w:style id="16">
+    <w:pPr>
+      <w:jc w:val="center"/>
+      <w:textAlignment w:val="center"/>
+      <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+    </w:pPr>
+    <w:rPr>
+      <w:rFonts w:ascii="Times New Roman" w:eastAsia="宋体" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+      <w:szCs w:val="24"/>
+      <w:sz w:val="21"/>
+    </w:rPr>
+  </w:style>
+  <w:abstractNum w:abstractNumId="0">
+    <w:nsid w:val="10DC7180"/>
+    <w:multiLevelType w:val="multilevel"/>
+    <w:tmpl w:val="02EEC54E"/>
+    <w:lvl w:ilvl="0">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="1-"/>
+      <w:suff w:val="nothing"/>
+      <w:lvlText w:val="表%1 "/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:hint="eastAsia"/>
+      </w:rPr>
+    </w:lvl>
+  </w:abstractNum>
+  <w:abstractNum w:abstractNumId="1">
+    <w:nsid w:val="1D8A79A0"/>
+    <w:multiLevelType w:val="multilevel"/>
+    <w:tmpl w:val="B2C4BE0C"/>
+    <w:lvl w:ilvl="0">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="1"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="32"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="1">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="2"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:hint="eastAsia"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="2">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="3"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="28"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="3">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="4"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+        <w:szCs w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="4">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="5"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4.%5"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+        <w:szCs w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="5">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="6"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4.%5.%6"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+        <w:szCs w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="6">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="7"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4.%5.%6.%7"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+        <w:szCs w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="7">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="8"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4.%5.%6.%7.%8"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+    <w:lvl w:ilvl="8">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="9"/>
+      <w:suff w:val="space"/>
+      <w:lvlText w:val="%1.%2.%3.%4.%5.%6.%7.%8.%9"/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b/>
+        <w:bCs w:val="0"/>
+        <w:i w:val="0"/>
+        <w:sz w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+  </w:abstractNum>
+  <w:abstractNum w:abstractNumId="2">
+    <w:nsid w:val="3B235EE7"/>
+    <w:multiLevelType w:val="multilevel"/>
+    <w:tmpl w:val="03C62A8E"/>
+    <w:lvl w:ilvl="0">
+      <w:start w:val="1"/>
+      <w:numFmt w:val="decimal"/>
+      <w:pStyle w:val="2-"/>
+      <w:suff w:val="nothing"/>
+      <w:lvlText w:val="图%1 "/>
+      <w:lvlJc w:val="left"/>
+      <w:pPr>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:rPr>
+        <w:rFonts w:ascii="宋体" w:eastAsia="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+        <w:b w:val="0"/>
+        <w:i w:val="0"/>
+        <w:spacing w:val="0"/>
+        <w:w w:val="100"/>
+        <w:kern w:val="0"/>
+        <w:position w:val="0"/>
+        <w:sz w:val="21"/>
+        <w:szCs w:val="24"/>
+      </w:rPr>
+    </w:lvl>
+  </w:abstractNum>
+  <table>
+    <w:tblPr>
+      <w:tblW w:w="5000" w:type="pct"/>
+      <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+    </w:tblPr>
+    <w:tblGrid>
+      <w:gridCol w:w="5616"/>
+      <w:gridCol w:w="2680"/>
+    </w:tblGrid>
+    <row>
+      <w:trPr>
+        <w:trHeight w:val="270"/>
+        <w:tblHeader/>
+      </w:trPr>
+      <w:tcPr>
+        <w:tcW w:w="3385" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="1615" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+    </row>
+    <row>
+      <w:trPr>
+        <w:trHeight w:val="270"/>
+      </w:trPr>
+      <w:tcPr>
+        <w:tcW w:w="3385" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="1615" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:hideMark/>
+      </w:tcPr>
+    </row>
+  </table>
+  <table>
+    <w:tblPr>
+      <w:tblW w:w="5000" w:type="pct"/>
+      <w:tblBorders>
+        <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+      </w:tblBorders>
+      <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+    </w:tblPr>
+    <w:tblGrid>
+      <w:gridCol w:w="1083"/>
+      <w:gridCol w:w="7213"/>
+    </w:tblGrid>
+    <row>
+      <w:tcPr>
+        <w:tcW w:w="653" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="4347" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+    </row>
+  </table>
+  <table>
+    <w:tblPr>
+      <w:tblW w:w="5000" w:type="pct"/>
+      <w:tblBorders>
+        <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+      </w:tblBorders>
+      <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+    </w:tblPr>
+    <w:tblGrid>
+      <w:gridCol w:w="1088"/>
+      <w:gridCol w:w="3448"/>
+      <w:gridCol w:w="1517"/>
+      <w:gridCol w:w="2243"/>
+    </w:tblGrid>
+    <row>
+      <w:tcPr>
+        <w:tcW w:w="656" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="4344" w:type="pct"/>
+        <w:gridSpan w:val="3"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+    </row>
+    <row>
+      <w:tcPr>
+        <w:tcW w:w="656" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="2078" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="914" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+      <w:tcPr>
+        <w:tcW w:w="1352" w:type="pct"/>
+        <w:tcBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tcBorders>
+        <w:vAlign w:val="center"/>
+        <w:hideMark/>
+      </w:tcPr>
+    </row>
+  </table>
+  <w:pgSz w:w="11906" w:h="16838"/>
+  <w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/>
+  <w:cols w:space="425"/>
+  <w:docGrid w:type="lines" w:linePitch="312"/>
+  <w:defaultTabStop w:val="420"/>
+  <w:characterSpacingControl w:val="compressPunctuation"/>
+<profile><slot mode="3" length="7"/><slot mode="4" length="7"/><slot mode="10" length="92"/><slot mode="5" length="5"/><slot mode="10" length="168"/><slot mode="13" length="0"/><slot mode="12" length="5"/><slot mode="10" length="51"/><slot mode="5" length="4"/><slot mode="6" length="4"/><slot mode="10" length="82"/><slot mode="11" length="4"/><slot mode="17" length="116"/><slot mode="6" length="5"/><slot mode="15" length="138"/><slot mode="11" length="4"/><slot mode="18" length="12"/><slot mode="6" length="5"/><slot mode="10" length="119"/><slot mode="6" length="4"/><slot mode="10" length="32"/><slot mode="11" length="4"/><slot mode="19" length="37"/><slot mode="5" length="5"/><slot mode="10" length="17"/><slot mode="10" length="89"/><slot mode="16" length="0"/><slot mode="12" length="5"/><slot mode="4" length="6"/><slot mode="10" length="92"/><slot mode="4" length="6"/><slot mode="10" length="79"/><slot mode="4" length="6"/><slot mode="10" length="63"/></profile></rules>
